@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Metode Simplex (dengan Rasio dan Analisis)</title>
+    <link rel="stylesheet" href="..\CSS\stylesheet.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Kalkulator Metode Simplex (dengan Rasio dan Analisis) dan Program Linear</h1>
+        <!--
+            <div style="align-items: center; max-width: 1000px; text-align: center;">
+            <button id="MS" onclick="MetodeSimplex">Metode Simplex</button>
+            <button id="PL" onclick="ProgramLinear">Program Linear</button>
+        </div>
+    -->
+    </div>
+    <div class="container">
+        <video controls poster="thumbnail.jpg">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+
+     <!--
+       <div class="video-container video">
+            <iframe src="https://youtu.be/lFR4utbwliw?si=9DgrZjGfuqdOpfzk" frameborder="0" allowfullscreen></iframe>
+        </div>
+     -->
+    </div>
+
+    <div class="container" id="ProgramLinear" style="margin-top: 40px;">
+        <div class="section">
+            <h1>📚 Program Linier — Materi, Contoh, dan Penyelesaian</h1>
+
+            <div class="materi-box">
+                <h2>📖 Materi Singkat</h2>
+                <p><strong>Program Linier</strong> adalah metode untuk mencari nilai maksimum atau minimum dari fungsi
+                    linear dengan kendala (constraints) linear. Contohnya digunakan dalam masalah produksi, distribusi,
+                    atau
+                    penjadwalan.</p>
+
+                <h3>Langkah-langkah Penyelesaian:</h3>
+                <ol>
+                    <li><strong>Temukan variabel keputusan</strong> - tentukan apa yang akan dioptimalkan</li>
+                    <li><strong>Tulis fungsi objektif</strong> - fungsi yang akan dimaksimumkan/diminimumkan</li>
+                    <li><strong>Temukan kendala</strong> - batasan-batasan yang harus dipenuhi</li>
+                    <li><strong>Temukan daerah layak</strong> - area yang memenuhi semua kendala</li>
+                    <li><strong>Cari solusi optimum</strong> - nilai optimal di titik pojok daerah layak</li>
+                </ol>
+            </div>
+
+            <div class="example-box">
+                <h2>🍹 Contoh Soal - Usaha Jus</h2>
+                <p>Seorang pengusaha jus ingin memproduksi dua jenis jus: <strong>Jus A</strong> dan <strong>Jus
+                        B</strong>.
+                    Keuntungan masing-masing adalah <strong>Rp4.000</strong> dan <strong>Rp3.000</strong> per botol.</p>
+
+                <h3>Kendala:</h3>
+                <ul>
+                    <li>2x + y ≤ 100 (bahan baku)</li>
+                    <li>x + 3y ≤ 120 (waktu)</li>
+                    <li>x ≥ 0, y ≥ 0 (non-negatif)</li>
+                </ul>
+
+                <h3>Fungsi Tujuan:</h3>
+                <p>Z = 4000x + 3000y (maksimumkan keuntungan)</p>
+
+                <h3>Penyelesaian:</h3>
+                <p>Dengan metode grafik, diperoleh titik optimal di <strong>(36, 28)</strong> dengan keuntungan
+                    <strong>Rp228.000</strong>
+                </p>
+            </div>
+        </div>
+
+        <!-- ==================== INPUT ==================== -->
+        <div class="section">
+            <h2>🛠️ Kalkulator Program Linier</h2>
+            <p>Masukkan data Anda di bawah ini untuk menyelesaikan masalah program linier:</p>
+
+            <div class="box">
+                <h3>Fungsi Tujuan (Z = aX + bY)</h3>
+                a: <input type="number" id="a" value="4000">
+                b: <input type="number" id="b" value="3000">
+            </div>
+
+            <div class="box">
+                <h3>Kendala 1 (a1X + b1Y ≤ c1)</h3>
+                a1: <input type="number" id="a1" value="2">
+                b1: <input type="number" id="b1" value="1">
+                c1: <input type="number" id="c1" value="100">
+            </div>
+
+            <div class="box">
+                <h3>Kendala 2 (a2X + b2Y ≤ c2)</h3>
+                a2: <input type="number" id="a2" value="1">
+                b2: <input type="number" id="b2" value="3">
+                c2: <input type="number" id="c2" value="120">
+            </div>
+
+            <div class="scale-control">
+                <strong>🔍 Pengaturan Skala Grafik:</strong><br>
+                <button id="zoomIn">Zoom In (+)</button>
+                <button id="zoomOut">Zoom Out (-)</button>
+                <span id="scaleValue">Skala: 10</span>
+            </div>
+
+            <button id="plotBtn">📊 Tampilkan Grafik</button>
+            <button id="downloadBtn">💾 Download Hasil Grafik</button>
+        </div>
+
+        <!-- ==================== GRAFIK BESAR ==================== -->
+        <canvas id="graph" width="900" height="700"></canvas>
+
+        <div id="result"></div>
+        <div id="explanation"></div>
+    </div>
+    <div class="container" id="MetodeSimplex" style="margin-top: 40px;">
+        <div class="section">
+            <h1>Kalkulator Metode Simplex (dengan Rasio dan Analisis)</h1>
+            <div class="materi-box">
+                <h2>Materi Singkat</h2>
+                <p></p>
+                <h3>Langkah Penyelesaian</h3>
+            </div>
+            <div class="example-box">
+                <h2>Contoh Soal</h2>
+            </div>
+        </div>
+        <div class="container">
+            <h2 style="text-align: center;">Gunakan untuk menyelesaikan persoalan Menggunakan Metode Simplex</h2>
+            <div class="input-section">
+                <div class="form-group">
+                    <label for="objective">Fungsi Tujuan</label>
+                    <select id="objective-type">
+                        <option value="max">Maksimalkan</option>
+                        <option value="min">Minimalkan</option>
+                    </select>
+                    <div style="width: max-content;height: 40px;"></div>
+                    <input type="text" id="objective" placeholder="Contoh: 3x1 + 5x2 + 4x3">
+                </div>
+                <div class="form-group">
+                    <label for="constraints">Kendala (satu per baris)</label>
+                    <textarea id="constraints" rows="6"
+                        placeholder="Contoh: 2x1 + 3x2 <= 8&#10;2x2 + 5x3 <= 10&#10;3x1 + 2x2 + 4x3 <= 15"></textarea>
+                </div>
+            </div>
+            <div class="form-group">
+                <button id="solve-btn">Selesaikan dengan Metode Simplex</button>
+            </div>
+            <div id="error-message" class="error"></div>
+            <div id="solution-container"></div>
+        </div>
+    </div>
+
+
+    <script src="..\Javascript\script.js"></script>
+</body>
+
+</html>

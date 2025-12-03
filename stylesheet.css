@@ -1,0 +1,254 @@
+  * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+  }
+
+  body {
+      margin: 0;
+      padding: 20px;
+      background-color: #f5f5f5;
+  }
+
+  .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .container-flex {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 150px;
+      border: 2px dashed #ccc;
+  }
+
+  video {
+      max-width: 100%;
+      height: auto;
+  }
+
+  h1 {
+      text-align: center;
+      color: #333;
+  }
+
+  .form-group {
+      margin-bottom: 15px;
+  }
+
+  label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+  }
+
+  input,
+  select,
+  textarea {
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      width: 100%;
+  }
+
+  button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+  }
+
+  button:hover {
+      background-color: #45a049;
+  }
+
+  .margin-button {
+      margin: 10px;
+  }
+
+  table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+  }
+
+  th,
+  td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+  }
+
+  th {
+      background-color: #f2f2f2;
+  }
+
+  .pivot {
+      background-color: #ffeb3b;
+      font-weight: bold;
+  }
+
+  .entering {
+      background-color: #c8e6c9;
+  }
+
+  .leaving {
+      background-color: #ffcdd2;
+  }
+
+  .iteration {
+      margin-top: 30px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background-color: #f9f9f9;
+  }
+
+  .solution {
+      margin-top: 20px;
+      padding: 15px;
+      border: 1px solid #4CAF50;
+      border-radius: 4px;
+      background-color: #e8f5e9;
+  }
+
+  .error {
+      color: red;
+      margin-top: 10px;
+  }
+
+  .input-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+  }
+
+  @media (max-width: 768px) {
+      .input-section {
+          grid-template-columns: 1fr;
+      }
+  }
+
+  /* visual tweaks for ratio column */
+  .ratio-cell {
+      color: #1565c0;
+      font-weight: bold;
+  }
+
+  .analysis {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #e3f2fd;
+      border-radius: 4px;
+      border-left: 4px solid #2196F3;
+  }
+
+  .analysis h4 {
+      margin-top: 0;
+      color: #0d47a1;
+  }
+
+  .analysis ul {
+      margin-bottom: 0;
+  }
+
+  .section {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      margin-bottom: 25px;
+  }
+
+  .box {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+  }
+
+  table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+  }
+
+  table,
+  th,
+  td {
+      border: 1px solid #ccc;
+  }
+
+  th,
+  td {
+      padding: 10px;
+      text-align: center;
+  }
+
+  input {
+      width: 80px;
+      padding: 5px;
+      margin: 5px;
+  }
+
+  button {
+      background: #007acc;
+      padding: 10px 15px;
+      border: none;
+      color: #fff;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 15px;
+      margin-right: 10px;
+  }
+
+  button:hover {
+      background: #005fa3;
+  }
+
+  canvas {
+      background: white;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      margin-top: 20px;
+      display: block;
+  }
+
+  #result,
+  #explanation {
+      background: #e8f4ff;
+      padding: 15px;
+      border-left: 5px solid #007acc;
+      margin-top: 20px;
+  }
+
+  .scale-control {
+      margin: 10px 0;
+      padding: 10px;
+      background: #f0f8ff;
+      border-radius: 5px;
+  }
+
+  .example-box {
+      background: #e8f5e9;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+      border-left: 5px solid #4caf50;
+  }
+
+  .materi-box {
+      background: #e3f2fd;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+      border-left: 5px solid #2196f3;
+  }
